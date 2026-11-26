@@ -1,0 +1,22 @@
+name: Offline checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y python3-tk python3-pil.imagetk ffmpeg xvfb xauth
+      - name: Syntax
+        run: |
+          /usr/bin/python3 -m py_compile minicinema.py
+          bash -n install.sh
+      - name: Offline tests (including small-screen GUI)
+        run: env PATH=/usr/bin:/bin xvfb-run -a -s '-screen 0 1024x600x24' /usr/bin/python3 -m unittest discover -s tests -v

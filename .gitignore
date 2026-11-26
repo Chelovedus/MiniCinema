@@ -1,0 +1,48 @@
+# Python and local build products
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+build/
+dist/
+# Private/runtime data — never commit these
+.env
+.env.*
+config.json
+history.json
+*.log
+*.log.*
+*.minicinema.json
+*.minicinema.jpg
+*.info.json
+*.part
+*.ytdl
+cookies*.txt
+*credentials*
+*secret*
+/covers/
+/Videos/
+/backups/
+*.zip
+*.tar.gz
+# Video assets are not distributed
+*.mp4
+*.mkv
+*.avi
+*.webm
+*.mov
+*.m4v
+*.ts
+*.mpg
+*.mpeg
+# Local state and private installation data
+settings.json
+watch_later/
+instance.lock
+activate.request
+resume-migrated
+.minicinema-downloads/
+*.part-*
+*.tmp
+# GIFs in assets/demo are intentional public UI demonstrations.

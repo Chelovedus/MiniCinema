@@ -103,19 +103,34 @@ python3 -u minicinema.py
 
 ## Демонстрация
 
-<p align="center"><img src="assets/demo/01-home.png" alt="Главное окно MiniCinema на экране 1024×600" width="92%"></p>
-<p align="center"><sub>Главное окно </sub></p>
+<p align="center">
+  <img src="assets/demo/01-home.png" alt="Главное окно MiniCinema" width="100%">
+</p>
+<p align="center"><sub>Главное окно</sub></p>
 
-<table>
-<tr>
-<td width="50%" valign="top"><b>01 · Поиск за несколько секунд</b><br>Введите название, выберите результат.<br><img src="assets/demo/02-search.gif" alt="Поиск и выбор видео" width="100%"></td>
-<td width="50%" valign="top"><b>02 · Смотреть и перематывать</b><br>MPV, полноэкранное видео, Esc — обратно в каталог.<br><img src="assets/demo/03-playback.gif" alt="Схема управления видеоплеером" width="100%"></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>03 · Своя фильмотека</b><br>Скачанные варианты качества, обложки, удаление с диска.<br><img src="assets/demo/04-library.gif" alt="Раздел Мои фильмы" width="100%"></td>
-<td width="50%" valign="top"><b>04 · Настройки и очистка</b><br>Видеорежим, ярлыки, удаление кеша, истории и данных.<br><img src="assets/demo/05-menu.gif" alt="Меню MiniCinema" width="100%"></td>
-</tr>
-</table>
+### 01 · Поиск за несколько секунд
+
+Введите название, выберите результат.
+
+<img src="assets/demo/02-search.gif" alt="Поиск и выбор видео" width="100%">
+
+### 02 · Смотреть и перематывать
+
+MPV, полноэкранное видео, Esc — обратно в каталог.
+
+<img src="assets/demo/03-playback.gif" alt="Управление видеоплеером" width="100%">
+
+### 03 · Своя фильмотека
+
+Скачанные варианты качества, обложки, удаление с диска.
+
+<img src="assets/demo/04-library.gif" alt="Раздел Мои фильмы" width="100%">
+
+### 04 · Настройки и очистка
+
+Видеорежим, ярлыки, удаление кеша, истории и данных.
+
+<img src="assets/demo/05-menu.gif" alt="Меню MiniCinema" width="100%">
 
 ## Возможности
 
